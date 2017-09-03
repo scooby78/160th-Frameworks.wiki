@@ -1,4 +1,4 @@
-# 160th SOR Mission Making Rules
+# 160th SOR Mission Making Guidelines
 
 ## Official Mission Rules
 
