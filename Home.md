@@ -26,9 +26,11 @@ When making a mission for official evenings you must include all regiments, they
 
 You may delete or add vehicle assets to the framework for a specific mission; however you must allow the appropriated numbers and types to achieve the mission. Added assets should be from the 160th SOR mod. 
 
-**No unauthorized scripts.**
+**No unauthorised scripts.**
 
 NO NOT EVER!
+
+[Authorised functions can be seen here](https://github.com/scooby78/160thSOR/wiki)
 
 **Night**
 
