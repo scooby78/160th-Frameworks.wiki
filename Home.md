@@ -1,6 +1,6 @@
 # 160th SOR Mission Making Guidelines
 
-## Official Mission Rules
+## Official Mission Guidelines
 
 Remember - Missions should be fun, not a laborious task
 
