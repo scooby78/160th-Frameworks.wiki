@@ -81,8 +81,9 @@ If these are not followed, it increases the difficulty for players to operate an
 When designing a mission avoid focusing on one element/unit of 160th SOR, balance the risk and reward for all participants.
 
 ### AI Count
-> Needs to be retested since recent performance updates
-No more the 150 AI placed while making the mission however, more can be added by Zeus as AI are killed. 
+> Needs to be retested since recent performance updates  
+
+No more than 150 AI placed while making the mission however, more can be added by Zeus as AI are killed. 
 
    
 ### Working with Command
