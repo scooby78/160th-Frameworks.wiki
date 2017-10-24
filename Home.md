@@ -41,7 +41,6 @@ If structures are placed to build a base, they must be appropriately set up, as 
 When making a mission for Wednesday Official Operations you should include all regiments. Missions must also be designed so that the different regiments are required to cooperate and work in concert with each other.
 You may exclude regiments with the explicit permission of the regiment leads.
 > Recommend to not exclude Infantry.
-> Needs to reference and guidelines for inclusion of Support elements ie:Blacksmith
 
 
 ### Assets/Supplies
