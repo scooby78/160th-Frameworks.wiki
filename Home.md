@@ -2,7 +2,7 @@
 
 ## Official Mission Guidelines
 
-_From the official Mission Rules – “Missions must be fun, no laborious task”_
+_From the official Mission Rules – “Missions must be fun, not a laborious task”_
 
 ### Operation Order
 If you wish to make operations for SOR, you must take on the responsibility of creating the briefing by the end of the preceding mission, as this is when the sign up for the mission is posted. This must include a briefing on enemy composition, disposition, and intent, as well as taskings and information for Havoc. 
@@ -41,6 +41,8 @@ If structures are placed to build a base, they must be appropriately set up, as 
 When making a mission for Wednesday Official Operations you should include all regiments. Missions must also be designed so that the different regiments are required to cooperate and work in concert with each other.
 You may exclude regiments with the explicit permission of the regiment leads.
 > Recommend to not exclude Infantry.
+
+> Need usage Paramaters for Support Elements ie: Blacksmith
 
 
 ### Assets/Supplies
